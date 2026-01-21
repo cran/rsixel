@@ -1,0 +1,16 @@
+428daa185a3b81341b52db38965bfd73 *DESCRIPTION
+bceca3a41c9a37d259175072bd08fca6 *LICENSE
+4148036c5fd71cb90ba74b511c128ac1 *NAMESPACE
+fca440f5b33d47e3c44c356f985819e8 *R/decode.R
+c1f89c3f9d636d47bdc73289bddda479 *R/encode.R
+fb43096ca39b679eadc1e2bc16e98e10 *R/imgcat.R
+9722412e1bc2f5afd2a99f4ddc452597 *R/read.R
+2ea19b0ce2e9bd9fcac8d1caa76d7cac *R/sixel.R
+a45c064c9f6e0cfc3b214a353401bcdf *README.md
+34edd3badab56ddb14fae1ed6305ac55 *inst/snake.six
+d89537d4e32321013c55b04dcd415b1b *man/imgcat.Rd
+4d2fea631eb728584bcf0864c7b7135b *man/readSIXEL.Rd
+4690634101c51aa928ec5e62fa96e3fb *man/sixel.Rd
+b0431ea1c06a27442edf0e252d0fa7ac *man/sixelDecode.Rd
+0c1f9b558a94d4ee910b850b1a706938 *man/sixelEncode.Rd
+7e099508528c9d9f5e30479e7c0ce118 *src/sixel_device.cpp
